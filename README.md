@@ -42,3 +42,18 @@ This project aligns with **AUTOSAR “Log and Trace Protocol Specification (PRS)
 - **Serial-first** (UART/USB-CDC) with minimal deps (e.g. `pyserial`).
 - **Streaming-oriented**: buffered `bytearray` + low copying.
 - **Typed Python API** and clean separation of IO / Framer / Parser.
+
+### Development Setup
+
+To set up a local development environment, create a virtual environment and install all development dependencies:
+
+```py
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+pre-commit install
+```
+
+**This will:**
+- Create an isolated Python environment in .venv/
+- Install the package in editable mode along with development extras (.[dev])
+- Set up pre-commit hooks to automatically run linting and formatting checks before each commit
