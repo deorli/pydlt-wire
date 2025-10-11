@@ -1,0 +1,7 @@
+# Ignoruj dowolny katalog zaczynający się od kropki (w każdym folderze)
+**/.*/
+
+# (opcjonalnie) zachowaj wybrane katalogi/pliki
+!.github/
+!.gitignore
+!.gitattributes
