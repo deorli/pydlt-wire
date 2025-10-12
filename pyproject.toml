@@ -8,7 +8,7 @@ version = "0.0.1"
 description = "Lightweight DLT wire protocol toolkit: framing, parsing, sinks, CLI."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Apache" }
+license = "Apache-2.0"
 authors = [
   { name = "Bator Mateusz", email = "deorli@o2.pl" }
 ]
@@ -16,13 +16,15 @@ keywords = ["DLT", "AUTOSAR", "logging", "embedded", "telemetry"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3 :: Only",
-  "License :: OSI Approved :: Apache 2.0 License",
-  "Operating System :: OS Independent",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: Other OS",
   "Topic :: Software Development :: Libraries",
   "Topic :: System :: Logging",
 ]
 
 dependencies = []
+
+[project.optional-dependencies]
 dev = [
   "ruff",
   "pre-commit",
@@ -32,10 +34,13 @@ dev = [
   # "pytest-cov",
   # "mypy",
 ]
-[project.optional-dependencies]
+cli = [
+  "typer",
+  "rich",
+]
 
 [project.scripts]
-dlt-wire = "pydlt_wire.cli.main:main"
+pydlt_wire = "pydlt_wire.cli.main:app"
 
 [tool.ruff]
 line-length = 100

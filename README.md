@@ -49,7 +49,7 @@ To set up a local development environment, create a virtual environment and inst
 
 ```py
 python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
+pip install -e ".[dev,cli]"
 pre-commit install
 ```
 
