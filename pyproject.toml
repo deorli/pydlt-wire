@@ -27,6 +27,8 @@ dev = [
   "ruff",
   "pre-commit",
   "pytest",
+  "packaging",
+  "tomli; python_version<'3.11'",
   # "pytest-cov",
   # "mypy",
 ]

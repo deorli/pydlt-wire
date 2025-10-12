@@ -1,5 +1,6 @@
 # Ignoruj dowolny katalog zaczynający się od kropki (w każdym folderze)
 **/.*/
+**/__pycache__/
 
 # (opcjonalnie) zachowaj wybrane katalogi/pliki
 !.github/
