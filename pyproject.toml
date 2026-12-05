@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
 authors = [
-  { name = "Bator Mateusz", email = "deorli@o2.pl" }
+  { name = "Bator Mateusz", email = "mateusz.bator.dev@gmail.com" }
 ]
 keywords = ["DLT", "AUTOSAR", "logging", "embedded", "telemetry"]
 classifiers = [
