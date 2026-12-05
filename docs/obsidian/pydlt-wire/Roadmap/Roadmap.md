@@ -46,7 +46,7 @@ Goal: a repo where writing and testing code is easy.
 - [ ] Single source of version (hatch can read `_version.py`, then the version test becomes trivial)
 
 ## M1 — Spec & data model 🟡 (started)
-Goal: decide *what* we model, and model it correctly before parsing anything.
+Goal: decide *what* is modelled, and model it correctly before parsing anything.
 
 - [x] First draft of `BaseHeader` / `ExtendedHeader` (v2 style) + `MessageType` enum
 - [x] First tests for types

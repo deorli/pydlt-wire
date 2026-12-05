@@ -49,7 +49,7 @@ flowchart LR
 | ⑦ CLI | user options | protocol internals | argv → session |
 
 > [!tip] The rule that makes this work
-> **②, ③ and ④ never do IO.** They take bytes and return objects. That means you can test 90 % of the library with hand-written byte strings, without any hardware attached.
+> **②, ③ and ④ never do IO.** They take bytes and return objects. As a result, about 90 % of the library can be tested with hand-written byte strings, without any hardware attached.
 
 ## 2. Data flow for one message (serial capture)
 
@@ -137,6 +137,6 @@ Mapping to what exists today: `types.py` → becomes `protocol/message.py` + `pr
 1. **Core has zero runtime dependencies.** `pyserial` → `[serial]` extra, `typer/rich` → `[cli]` extra.
 2. **No IO in protocol/framing/payload.** Bytes in, objects out.
 3. **Never lose bytes.** Writer stores original frames; framer counts what it skips.
-4. **Spec-traceable.** Every constant/field cites the PRS section or requirement ID (you already started this in test messages, which is great).
+4. **Spec-traceable.** Every constant/field cites the PRS section or requirement ID.
 5. **Typed public API.** Run mypy in CI (it would already have caught bugs in the current tests, see [[Project Status 2026-12-05]]).
 6. **Golden test vectors.** Real captured frames as hex in `tests/data/`, used across parser/framer/storage tests.

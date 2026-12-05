@@ -25,12 +25,12 @@ updated: 2026-12-05
 | Architecture | [[Architecture Overview]] | Layers, data flow, target package layout, design rules |
 | Roadmap | [[Roadmap]] | Milestones M0–M8 with done / to-do checklists |
 | Status | [[Project Status 2026-12-05]] | What exists, what works, issues found in code & tests |
-| Decisions | [[ADR-001 Protocol version]] | DLT v1 vs v2 (**needs your decision**) |
+| Decisions | [[ADR-001 Protocol version]] | DLT v1 vs v2 (**decision pending**) |
 | Decisions | [[ADR-002 Message data model]] | TypedDict vs dataclasses for parsed messages |
-| Reference | [[DLT Wire Format Cheatsheet]] | Byte layouts you need while coding |
+| Reference | [[DLT Wire Format Cheatsheet]] | Byte layouts of the DLT headers |
 
 ## Next 3 steps
 
 1. Decide [[ADR-001 Protocol version]] (everything else depends on it).
 2. Commit the uncommitted work and fix the quick wins from [[Project Status 2026-12-05#Quick wins]].
-3. Start **M2: header parser**. It's pure functions, so you can test it without any hardware.
+3. Start **M2: header parser**. Pure functions, testable without hardware.

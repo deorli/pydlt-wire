@@ -8,7 +8,7 @@ updated: 2026-12-05
 Back to [[pyDLT-wire Home]] · Decision context: [[ADR-001 Protocol version]]
 
 > [!warning] Verify before coding
-> This is a memory aid, written from the PRS (R20-11, v1) and COVESA dlt-daemon conventions. Always confirm bit positions and sizes against the spec PDF, and cite the requirement ID in your code/tests.
+> This is a memory aid, written from the PRS (R20-11, v1) and COVESA dlt-daemon conventions. Always confirm bit positions and sizes against the spec PDF, and cite the requirement ID in code and tests.
 
 ## Message on the wire
 
